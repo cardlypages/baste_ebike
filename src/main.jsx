@@ -48,135 +48,143 @@ const LOCATION =
 
 const PRODUCTS = [
   {
-    name: "Lumin EV",
+    name: "Eclipse 4-Door",
     image: "ecar-01.jpg",
-    price: "₱299,999",
-    label: "PREMIUM E-CAR",
+    price: "₱180,000",
+    label: "BUILT-IN SOLAR",
   },
   {
-    name: "Infinity EV",
+    name: "Eclipse 4-Door Upgraded",
     image: "ecar-02.jpg",
-    price: "₱299,999",
-    label: "5 DOOR",
+    price: "₱190,000",
+    label: "UPGRADED VERSION",
   },
   {
-    name: "Baste Seagull",
+    name: "Ridge EV 4-Door",
     image: "ecar-03.jpg",
-    price: "₱269,999",
+    price: "₱165,000",
+    label: "2 DESIGNS AVAILABLE",
+  },
+  {
+    name: "Phoenix 2-Door",
+    image: "ecar-04.jpg",
+    price: "₱149,000",
+    label: "WITH AIRCON",
+  },
+  {
+    name: "Beetle Solar 4-Door",
+    image: "ecar-05.jpg",
+    price: "₱190,000",
+    label: "SOLAR E-CAR",
+  },
+  {
+    name: "Elite EV 2-Door",
+    image: "ecar-06.jpg",
+    price: "₱180,000",
+    label: "CHINA ASSEMBLED",
+  },
+  {
+    name: "Alpha EV 5-Door",
+    image: "ecar-07.jpg",
+    price: "₱300,000",
     label: "PREMIUM E-CAR",
   },
   {
-    name: "Ridge EV",
-    image: "ecar-04.jpg",
-    price: "₱169,999",
-    label: "4 DOOR",
+    name: "Viper",
+    image: "ecar-08.jpg",
+    price: "₱250,000",
+    label: "PREMIUM E-CAR",
   },
   {
-    name: "Ridge V2",
-    image: "ecar-05.jpg",
-    price: "₱169,999",
-    label: "4 DOOR",
+    name: "Infinity 5-Door",
+    image: "ecar-09.jpg",
+    price: "₱300,000",
+    label: "PREMIUM E-CAR",
   },
-  { name: "Viper", image: "ecar-06.jpg", price: "₱229,999", label: "4 DOOR" },
   {
-    name: "Bestune Pony",
-    image: "ecar-07.jpg",
+    name: "Bestune Pony V1",
+    image: "ecar-10.jpg",
     price: "₱488,000",
     label: "EXPRESSWAY LEGAL",
   },
   {
     name: "Bestune Pony V2 Comfort",
-    image: "ecar-08.jpg",
+    image: "ecar-11.jpg",
     price: "₱528,000",
     label: "EXPRESSWAY LEGAL",
-  },
-  {
-    name: "Lumina EV",
-    image: "ecar-09.jpg",
-    price: "₱259,999 / ₱299,999",
-    label: "PREMIUM E-CAR",
-  },
-  {
-    name: "Eclipse V2",
-    image: "ecar-10.jpg",
-    price: "₱209,999",
-    label: "BUILT-IN SOLAR",
-  },
-  {
-    name: "Adventure EV",
-    image: "ecar-11.jpg",
-    price: "₱299,999",
-    label: "5 DOOR",
-  },
-  {
-    name: "Eclipse",
-    image: "ecar-12.jpg",
-    price: "₱199,999",
-    label: "SOLAR E-CAR",
-  },
-  {
-    name: "Phoenix",
-    image: "ecar-13.jpg",
-    price: "₱159,999",
-    label: "LIMITED STOCK",
-  },
-  {
-    name: "Alpha EV",
-    image: "ecar-14.jpg",
-    price: "₱299,999",
-    label: "5 DOOR",
   },
 ];
 
 // Additional Big Tires and cargo models from the newly supplied promotional posters.
 const BIG_TIRE_PRODUCTS = [
   {
-    name: "Prada Closed Back",
-    image: "prada-closed-back.jpg",
-    price: "See poster for price",
-    label: "CLOSED-BACK E-TRIKE",
+    name: "Beast Cargo",
+    image: "beast-cargo.jpg",
+    price: "₱180,000",
+    label: "2-CAB • 2-DOOR CARGO",
+    category: "big-tires",
+  },
+  {
+    name: "Cruiser",
+    image: "cruiser.jpg",
+    price: "₱145,000",
+    label: "PASSENGER GOLFCART",
+    category: "big-tires",
+  },
+  {
+    name: "Giant Golfcart",
+    image: "giant-golfcart.jpg",
+    price: "₱158,000",
+    label: "GOLFCART",
+    category: "big-tires",
+  },
+  {
+    name: "Hummer Golfmax",
+    image: "hummer-golfmax.jpg",
+    price: "₱125,000",
+    label: "PASSENGER GOLFCART",
+    category: "big-tires",
+  },
+  {
+    name: "Mini Bus Golfcart",
+    image: "mini-bus.jpg",
+    price: "₱180,000",
+    label: "8–10 SEATER GOLFCART",
+    category: "big-tires",
+  },
+  {
+    name: "Mini Tamaraw",
+    image: "mini-tamaraw.jpg",
+    price: "₱145,000",
+    label: "CARGO / UTILITY E-TRIKE",
     category: "big-tires",
   },
   {
     name: "Monster Cargo 2-in-1",
     image: "monster-cargo-2in1.jpg",
-    price: "₱139,999 / ₱169,999",
-    label: "CARGO • 8–10 SEATER",
+    price: "₱125,000",
+    label: "PASSENGER / CARGO",
     category: "big-tires",
   },
   {
-    name: "Beast Cargo",
-    image: "beast-cargo.jpg",
-    price: "₱169,999 / ₱189,999",
-    label: "CARGO E-TRIKE",
+    name: "Raptor V2",
+    image: "raptor-v2.jpg",
+    price: "₱150,000",
+    label: "4-DOOR GOLFCART",
     category: "big-tires",
   },
   {
-    name: "Raptor",
-    image: "raptor.jpg",
-    price: "₱149,999",
-    label: "PASSENGER E-TRIKE",
+    name: "Titan Pro",
+    image: "titan-pro.jpg",
+    price: "₱255,000",
+    label: "4-SEATER PROFESSIONAL GOLFCART",
     category: "big-tires",
   },
   {
-    name: "Hummer Version 2",
-    image: "hummer-v2.jpg",
-    price: "₱124,999",
-    label: "PASSENGER E-TRIKE",
-    category: "big-tires",
-  },
-  {
-    name: "Tanker",
-    image: "tanker.jpg",
-    price: "₱109,999",
-    label: "BIG-TIRE E-TRIKE",
-    category: "big-tires",
-  },
-  {
-    name: "Raptor V3 Solar",
-    image: "raptor-v3-solar.jpg",
-    price: "₱129,999",
-    label: "SOLAR • 4 DOOR",
+    name: "Vintage Big Tire",
+    image: "vintage-bigtire.jpg",
+    price: "₱110,000",
+    label: "BIG-TIRE PASSENGER GOLFCART",
     category: "big-tires",
   },
 ];
@@ -551,7 +559,7 @@ function App() {
                   }
                   aria-label={
                     index === 5
-                      ? "View all 14 e-car models"
+                      ? "View all 11 e-car models"
                       : `View ${product.name}`
                   }
                 >
@@ -562,7 +570,7 @@ function App() {
                   />
                   {index === 5 ? (
                     <span className="more-products-overlay">
-                      <strong>+8</strong>
+                      <strong>+6</strong>
                       <b>MORE MODELS</b>
                       <small>Tap to browse all cars</small>
                     </span>
@@ -578,7 +586,7 @@ function App() {
             </div>
             <div className="catalog-menu-footer">
               <span>
-                <CarFront size={17} /> 14 E-CAR MODELS + 7 BIG-TIRE MODELS
+                <CarFront size={17} /> 11 E-CAR MODELS + 10 BIG-TIRE MODELS
               </span>
               <div className="catalog-footer-actions">
                 <button
@@ -981,7 +989,7 @@ function App() {
                 className={catalogCategory === "ecars" ? "active" : ""}
                 onClick={() => setCatalogCategory("ecars")}
               >
-                <CarFront size={17} /> E-Cars <span>14</span>
+                <CarFront size={17} /> E-Cars <span>11</span>
               </button>
               <button
                 role="tab"
@@ -989,7 +997,7 @@ function App() {
                 className={catalogCategory === "big-tires" ? "active" : ""}
                 onClick={() => setCatalogCategory("big-tires")}
               >
-                <Truck size={17} /> Big Tires & Cargo <span>7</span>
+                <Truck size={17} /> Big Tires & Cargo <span>10</span>
               </button>
             </div>
             <div className="catalog-modal-grid">
