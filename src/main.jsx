@@ -32,8 +32,8 @@ import logo from "./assets/baste-logo.png";
 import promoPoster from "./assets/pamaskong-handog.png";
 import "./styles.css";
 
-const FACEBOOK_URL = "https://www.facebook.com/Basteebike";
-const MESSENGER_URL = "https://m.me/Basteebike";
+const FACEBOOK_URL = "https://www.facebook.com/basteebikebodega";
+const MESSENGER_URL = "https://m.me/basteebikebodega";
 const YOUTUBE_URL = "https://www.youtube.com/channel/UCbl_qJ6uZH3Cwl_NzgHwDRA";
 const TIKTOK_URL = "https://www.tiktok.com/@iamlolmumai";
 const PHONE_NUMBERS = [
@@ -880,7 +880,7 @@ function App() {
               </span>
               <a
                 className="btn btn-dark"
-                href="https://m.me/Basteebike"
+                href="https://m.me/basteebikebodega"
                 target="_blank"
                 rel="noreferrer"
               >
